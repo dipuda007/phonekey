@@ -1,0 +1,17 @@
+[package]
+name = "pk-sys"
+description = "PhoneKey system helpers: single instance, PC and phone health, power and CPU meters"
+edition.workspace = true
+version.workspace = true
+
+[lib]
+name = "pk_sys"
+path = "src/lib.rs"
+
+[dependencies]
+pk-base = { path = "../pk-base" }
+pk-link = { path = "../pk-link" }
+pk-win = { path = "../pk-win" }
+serde_json.workspace = true
+log.workspace = true
+windows-sys.workspace = true

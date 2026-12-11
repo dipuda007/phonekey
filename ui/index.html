@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhoneKey 32</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="booting">
+<header id="top">
+  <div class="brand">
+    <img src="icon.png" alt="" width="26" height="26">
+    <span class="brand-name">PhoneKey</span><span class="brand-ver" id="ver">24</span>
+  </div>
+  <div class="seg mode-seg" id="modeSeg" role="tablist" aria-label="Mode"></div>
+  <div id="profileBtnWrap"></div>
+  <div class="grow"></div>
+  <button class="conn" id="connPill" title="Phone connection"></button>
+  <div class="top-actions" id="topActions"></div>
+</header>
+
+<main id="stage">
+  <div id="stageInner">
+    <div id="phone" class="phone">
+      <img id="shot" alt="" draggable="false">
+      <div id="phoneVeil"></div>
+      <svg id="overlay" xmlns="http://www.w3.org/2000/svg"></svg>
+      <div id="fingers"></div>
+    </div>
+    <div id="empty"></div>
+  </div>
+  <div id="editToolbar" class="floatbar" hidden></div>
+  <div id="stageChips"></div>
+</main>
+
+<aside id="dock">
+  <nav id="dockTabs" role="tablist"></nav>
+  <div id="dockBody"></div>
+</aside>
+
+<footer id="status"></footer>
+
+<div id="toasts" aria-live="polite"></div>
+<div id="layer"></div>
+<script>
+// Boot guard. A syntax error in app.js or a module it imports stops the whole module graph before app.js can
+// install its own error hook, and the page stays hidden (body.booting) on a black background: the first v24 build
+// did exactly that. This plain script runs first, logs such errors to phonekey-v32.log and shows them.
+(function () {
+  function log(text) { try { window.ipc.postMessage(JSON.stringify({ op: 'log', text: 'boot: ' + text })); } catch (e) {} }
+  var errors = [];
+  window.addEventListener('error', function (e) {
+    if (window.__pkUp) return;
+    var text = (e.message || 'error') + ' at ' + (e.filename || '?') + ':' + (e.lineno || 0);
+    errors.push(text);
+    log(text);
+  });
+  setTimeout(function () {
+    if (window.__pkUp) return;
+    log('the page script did not start' + (errors.length ? '' : ' (no error reported)'));
+    var box = document.createElement('div');
+    box.style.cssText = 'position:fixed;inset:0;display:grid;place-items:center;background:#080b12;color:#e8eef8;font:14px/1.5 Segoe UI,sans-serif;visibility:visible;z-index:99;padding:24px';
+    box.innerHTML = '<div style="max-width:640px"><h2 style="margin:0 0 8px">The PhoneKey page did not start</h2><p style="color:#9ba8bf">Keys and the mouse still reach the phone. The details are in phonekey-v32.log.</p><pre style="white-space:pre-wrap;color:#ffb020"></pre></div>';
+    box.querySelector('pre').textContent = errors.join('\n');
+    document.body.classList.remove('booting');
+    document.body.replaceChildren(box);
+  }, 4000);
+})();
+</script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

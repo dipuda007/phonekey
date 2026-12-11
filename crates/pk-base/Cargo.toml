@@ -1,0 +1,9 @@
+[package]
+name = "pk-base"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+serde_json.workspace = true
+log.workspace = true
+windows-sys.workspace = true

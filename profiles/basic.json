@@ -1,0 +1,67 @@
+{
+  "name": "Basic (stick + camera)",
+  "look_toggle_key": "left ctrl",
+  "free_cursor_key": "left alt",
+  "lock_key": "f6",
+  "aspect": [
+    2400,
+    1080
+  ],
+  "notes": "The two controls almost every 3D game has: WASD on the stick, the mouse on the camera. Add buttons in Edit (F2).",
+  "controls": [
+    {
+      "type": "look",
+      "x": 0.62,
+      "y": 0.45,
+      "range": 1.0,
+      "offscreen": false,
+      "sens_x": 0.6,
+      "sens_y": 0.6,
+      "invert_y": false,
+      "far_damping": 0.0,
+      "far_curve": "off",
+      "start_kick": 0.0,
+      "style": "phonekey",
+      "label": "Camera"
+    },
+    {
+      "type": "joystick",
+      "x": 0.17,
+      "y": 0.76,
+      "radius": 0.14,
+      "up": "w",
+      "left": "a",
+      "down": "s",
+      "right": "d",
+      "modifier_key": null,
+      "modifier_scale": 0.5,
+      "label": "Move"
+    },
+    {
+      "type": "tap",
+      "key": "mouse left",
+      "x": 0.84,
+      "y": 0.66,
+      "mode": "hold",
+      "size": 0.06,
+      "label": "Fire",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": true,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "space",
+      "x": 0.93,
+      "y": 0.8,
+      "mode": "tap",
+      "size": 0.045,
+      "label": "Jump",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    }
+  ]
+}

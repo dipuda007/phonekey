@@ -1,0 +1,9 @@
+[package]
+name = "pk-mapper"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+pk-base = { path = "../pk-base" }
+serde_json.workspace = true
+log.workspace = true

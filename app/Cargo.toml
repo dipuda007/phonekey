@@ -1,0 +1,26 @@
+[package]
+name = "phonekey-desktop"
+version = "32.0.0"
+edition = "2024"
+description = "PhoneKey: play any Android game with your PC keyboard and mouse"
+
+[[bin]]
+name = "PhoneKey"
+path = "src/main.rs"
+
+[dependencies]
+pk-base = { path = "../crates/pk-base" }
+pk-link = { path = "../crates/pk-link" }
+pk-mapper = { path = "../crates/pk-mapper" }
+pk-win = { path = "../crates/pk-win" }
+pk-sys = { path = "../crates/pk-sys" }
+wry = { version = "0.57", default-features = false, features = ["devtools"] }
+raw-window-handle = "0.6"
+serde_json = { version = "1", features = ["preserve_order"] }
+log = "0.4"
+windows-sys = { version = "0.59", features = [
+  "Win32_Foundation", "Win32_UI_WindowsAndMessaging", "Win32_Graphics_Gdi", "Win32_UI_Input",
+  "Win32_UI_Input_KeyboardAndMouse", "Win32_System_LibraryLoader", "Win32_System_Threading",
+  "Win32_UI_HiDpi", "Win32_UI_Shell", "Win32_Graphics_Dwm", "Win32_System_Console", "Win32_System_Com",
+  "Win32_UI_Controls_Dialogs", "Win32_System_SystemInformation",
+] }

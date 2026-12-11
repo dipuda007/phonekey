@@ -1,0 +1,2 @@
+# The app writes profiles with Windows line endings; keep the starter ones byte-exact
+profiles/*.json -text

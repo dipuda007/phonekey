@@ -1,0 +1,18 @@
+# build output
+/target/
+/server/build/
+/server/.cache/
+# what PhoneKey writes next to itself while it runs
+/tools/
+/settings*.json
+/phonekey*.log*
+/blackbox/
+/sessions/
+/backups/
+/presets/
+/profiles/.trash/
+/last_screenshot.png
+/ui/shot.png
+/ui-dev/shots/
+# local toolchain config
+/.cargo/

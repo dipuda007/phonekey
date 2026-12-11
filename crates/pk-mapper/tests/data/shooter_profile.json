@@ -1,0 +1,570 @@
+{
+  "name": "Shooter (test profile)",
+  "look_toggle_key": "left ctrl",
+  "free_cursor_key": "left alt",
+  "lock_key": "f6",
+  "aspect": [
+    2400,
+    1080
+  ],
+  "controls": [
+    {
+      "type": "look",
+      "x": 0.55,
+      "y": 0.62,
+      "range": 1,
+      "offscreen": false,
+      "sens_x": 0.27,
+      "sens_y": 0.4,
+      "invert_y": false,
+      "far_damping": 5,
+      "far_curve": "custom",
+      "start_kick": 0,
+      "style": "phonekey",
+      "label": "Camera",
+      "fire_sens_y": 1.81
+    },
+    {
+      "type": "tap",
+      "key": "mouse left",
+      "x": 0.8256,
+      "y": 0.721,
+      "mode": "hold",
+      "size": 0.06,
+      "label": "Fire",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": true,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "tab",
+      "x": 0.1775,
+      "y": 0.507,
+      "mode": "hold",
+      "size": 0.035,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "g",
+      "x": 0.7728,
+      "y": 0.9564,
+      "mode": "tap",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "x",
+      "x": 0.5727,
+      "y": 0.3871,
+      "mode": "repeat",
+      "size": 0.035,
+      "label": "",
+      "rate": 30,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "q",
+      "x": 0.9326,
+      "y": 0.0992,
+      "mode": "tap",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "2",
+      "x": 0.5888,
+      "y": 0.0667,
+      "mode": "tap",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "t",
+      "x": 0.9546,
+      "y": 0.519,
+      "mode": "tap",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": true
+    },
+    {
+      "type": "tap",
+      "key": "m",
+      "x": 0.1876,
+      "y": 0.1126,
+      "mode": "hold",
+      "size": 0.035,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "n",
+      "x": 0.187,
+      "y": 0.0421,
+      "mode": "hold",
+      "size": 0.035,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "c",
+      "x": 0.1168,
+      "y": 0.1517,
+      "mode": "hold",
+      "size": 0.035,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "macro",
+      "key": "mouse 5",
+      "x": 0.5919,
+      "y": 0.6131,
+      "steps": [
+        {
+          "tap": [
+            0.8695,
+            0.1775
+          ]
+        },
+        {
+          "wait": 0.05
+        },
+        {
+          "tap": [
+            0.9508,
+            0.5257
+          ]
+        }
+      ],
+      "release_steps": [],
+      "label": "Sniper scope",
+      "recenter_camera": true,
+      "play": "once"
+    },
+    {
+      "type": "tap",
+      "key": "1",
+      "x": 0.0656,
+      "y": 0.5654,
+      "mode": "hold",
+      "size": 0.035,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "wheel up",
+      "x": 0.9527,
+      "y": 0.1671,
+      "mode": "hold",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "r",
+      "x": 0.912,
+      "y": 0.1649,
+      "mode": "hold",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "e",
+      "x": 0.8775,
+      "y": 0.1727,
+      "mode": "hold",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "4",
+      "x": 0.9358,
+      "y": 0.3519,
+      "mode": "hold",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "4",
+      "x": 0.8804,
+      "y": 0.3519,
+      "mode": "hold",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "4",
+      "x": 0.8254,
+      "y": 0.3519,
+      "mode": "hold",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "4",
+      "x": 0.7792,
+      "y": 0.3519,
+      "mode": "hold",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "space",
+      "x": 0.9483,
+      "y": 0.6867,
+      "mode": "tap",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "z",
+      "x": 0.9541,
+      "y": 0.7414,
+      "mode": "tap",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "caps lock",
+      "x": 0.9483,
+      "y": 0.8128,
+      "mode": "tap",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "f",
+      "x": 0.7044,
+      "y": 0.5922,
+      "mode": "hold",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "f",
+      "x": 0.7355,
+      "y": 0.581,
+      "mode": "hold",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "3",
+      "x": 0.1729,
+      "y": 0.4377,
+      "mode": "hold",
+      "size": 0.035,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "joystick",
+      "x": 0.1759,
+      "y": 0.7879,
+      "radius": 0.1618,
+      "up": "w",
+      "left": "a",
+      "down": "s",
+      "right": "d",
+      "modifier_key": null,
+      "modifier_scale": 0.5,
+      "label": "Move"
+    },
+    {
+      "type": "tap",
+      "key": "u",
+      "x": 0.0656,
+      "y": 0.6735,
+      "mode": "hold",
+      "size": 0.035,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "i",
+      "x": 0.6326,
+      "y": 0.7226,
+      "mode": "hold",
+      "size": 0.035,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "0",
+      "x": 0.6095,
+      "y": 0.7159,
+      "mode": "hold",
+      "size": 0.035,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "0",
+      "x": 0.8368,
+      "y": 0.7663,
+      "mode": "hold",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "macro",
+      "key": "mouse 4",
+      "x": 0.8789,
+      "y": 0.9539,
+      "steps": [
+        {
+          "taps": [
+            [
+              0.0683,
+              0.6585
+            ],
+            [
+              0.9463,
+              0.7991
+            ]
+          ]
+        },
+        {
+          "wait": 0.05
+        },
+        {
+          "tap": [
+            0.84,
+            0.7511
+          ]
+        }
+      ],
+      "release_steps": [],
+      "label": "Crouch + shield",
+      "recenter_camera": false,
+      "play": "once"
+    },
+    {
+      "type": "tap",
+      "key": "mouse right",
+      "x": 0.0807,
+      "y": 0.6556,
+      "mode": "hold",
+      "size": 0.035,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "wheel down",
+      "x": 0.7651,
+      "y": 0.8601,
+      "mode": "hold",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "v",
+      "x": 0.4094,
+      "y": 0.9785,
+      "mode": "hold",
+      "size": 0.035,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "l",
+      "x": 0.7175,
+      "y": 0.9573,
+      "mode": "tap",
+      "size": 0.02,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "left shift",
+      "x": 0.07,
+      "y": 0.49,
+      "mode": "hold",
+      "size": 0.035,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "8",
+      "x": 0.606,
+      "y": 0.7384,
+      "mode": "repeat",
+      "size": 0.035,
+      "label": "",
+      "rate": 30,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "8",
+      "x": 0.082,
+      "y": 0.672,
+      "mode": "hold",
+      "size": 0.035,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    },
+    {
+      "type": "tap",
+      "key": "`",
+      "x": 0.5796,
+      "y": 0.8276,
+      "mode": "hold",
+      "size": 0.035,
+      "label": "",
+      "rate": 15,
+      "repeat_count": 0,
+      "aim_drag": false,
+      "recenter_camera": false
+    }
+  ],
+  "notes": "Test profile: a typical shooter layout on a 20:9 phone. Check positions with F2 + F5."
+}
